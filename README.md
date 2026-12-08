@@ -42,7 +42,7 @@ http://localhost:8000/docs
 
 #### Available API Endpoints ####
 
-**1. Ask a Question**
+**** 1. Ask a Question ****
 
 POST /ask
 
