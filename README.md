@@ -54,7 +54,7 @@ Request:
 
 The system retrieves relevant information and generates an answer using the available document context.
 
-**2. Search Documents**
+**** 2. Search Documents ****
 
 GET /search?q=refund&method=bm25
 
