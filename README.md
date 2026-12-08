@@ -232,7 +232,7 @@ Even though both sentences express nearly the same meaning, BM25 and TF-IDF may 
 
 This is one of the main reasons modern RAG systems use dense embeddings.
 
-## Advanced Challenges
+#### Advanced Challenges ####
 
 ### 1. Add Dense Embedding Retrieval ###
 
