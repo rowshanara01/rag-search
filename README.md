@@ -92,7 +92,7 @@ Large documents are divided into smaller text segments called chunks.
 
 A sliding-window strategy with overlap is used to preserve context between neighboring chunks.
 
-**3. Indexing**
+**** 3. Indexing**
 
 The system builds search indexes using:
 
