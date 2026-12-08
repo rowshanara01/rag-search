@@ -190,7 +190,7 @@ If the external LLM fails or becomes unavailable, the application should fall ba
 
 This helps maintain basic search functionality without depending entirely on an external AI service.
 
-### 8. Runtime Document Ingestion
+#### 8. Runtime Document Ingestion ####
 
 Allow new documents to be added while the application is running.
 
