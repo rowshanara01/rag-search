@@ -86,7 +86,7 @@ Document → Chunking (Sliding Window) → Indexing (BM25 + TF-IDF) → Hybrid R
 
 Company documents are collected and prepared for indexing.
 
-**2. Chunking**
+**** 2. Chunking**
 
 Large documents are divided into smaller text segments called chunks.
 
