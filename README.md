@@ -214,7 +214,7 @@ This helps ensure the application remains reliable as new features are added.
 
 The retrieval evaluation in evaluate.py reveals an important limitation.
 
-### Hard Paraphrased Questions
+#### Hard Paraphrased Questions ####
 
 For example:
 
