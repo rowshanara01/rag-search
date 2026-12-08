@@ -155,7 +155,7 @@ Combine BM25 and TF-IDF search results using Reciprocal Rank Fusion (RRF).
 
 Instead of depending on a single retrieval method, hybrid search combines multiple ranking signals to improve document retrieval.
 
-#### 4. Retrieval Evaluation
+#### 4. Retrieval Evaluation ####
 
 Evaluate retrieval quality before evaluating the LLM's answer generation.
 
