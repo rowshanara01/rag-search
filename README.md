@@ -60,7 +60,7 @@ GET /search?q=refund&method=bm25
 
 Search the knowledge base using BM25 retrieval.
 
-**** 3. Ingest New Documents**
+**** 3. Ingest New Documents ****
 
 POST /ingest
 
