@@ -117,7 +117,7 @@ If the relevance score is too low, the system responds:
 
 This prevents the system from generating answers without sufficient supporting context.
 
-**6. LLM-Based Answer Generation**
+**** 6. LLM-Based Answer Generation**
 
 Send the retrieved document chunks to the LLM as context.
 
