@@ -210,7 +210,7 @@ Test important components, including:
 
 This helps ensure the application remains reliable as new features are added.
 
-## Project Limitations
+#### Project Limitations ####
 
 The retrieval evaluation in evaluate.py reveals an important limitation.
 
