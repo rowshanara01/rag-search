@@ -82,7 +82,7 @@ Document → Chunking (Sliding Window) → Indexing (BM25 + TF-IDF) → Hybrid R
 
 
 
-**** 1. Document Processing**
+**** 1. Document Processing ****
 
 Company documents are collected and prepared for indexing.
 
