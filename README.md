@@ -107,7 +107,7 @@ Combine multiple retrieval methods using Reciprocal Rank Fusion (RRF).
 
 This helps improve retrieval quality by combining results from different search techniques.
 
-**5. Relevance Guard**
+**** 5. Relevance Guard**
 
 Check whether the retrieved documents contain sufficiently relevant information.
 
