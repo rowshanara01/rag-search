@@ -123,7 +123,7 @@ Send the retrieved document chunks to the LLM as context.
 
 The LLM generates an answer based on the provided information rather than relying entirely on its general knowledge.
 
-**** 7. Citations**
+**** 7. Citations ****
 
 Include source references such as [1] and [2] in the generated answer.
 
