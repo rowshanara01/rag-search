@@ -101,7 +101,7 @@ The system builds search indexes using:
 
 These indexes allow the system to find relevant information efficiently.
 
-**4. Hybrid Retrieval**
+**** 4. Hybrid Retrieval**
 
 Combine multiple retrieval methods using Reciprocal Rank Fusion (RRF).
 
