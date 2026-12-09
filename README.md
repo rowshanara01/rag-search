@@ -271,7 +271,7 @@ Extend document ingestion to support:
 
 Extract their text, process the content, generate chunks, and add them to the knowledge base.
 
-### 5. Add Bangla Document Support
+#### 5. Add Bangla Document Support ####
 
 Extend the retrieval system to support Bangla documents and queries.
 
@@ -279,7 +279,7 @@ Implement appropriate Bangla tokenization and text preprocessing.
 
 The goal is to allow users to ask questions in Bangla and retrieve relevant information from Bangla documents.
 
-### 6. Implement LLM Answer Faithfulness Checking
+####6. Implement LLM Answer Faithfulness Checking
 
 Add a faithfulness evaluation mechanism.
 
