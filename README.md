@@ -279,7 +279,7 @@ Implement appropriate Bangla tokenization and text preprocessing.
 
 The goal is to allow users to ask questions in Bangla and retrieve relevant information from Bangla documents.
 
-####6. Implement LLM Answer Faithfulness Checking
+####6. Implement LLM Answer Faithfulness Checking ####
 
 Add a faithfulness evaluation mechanism.
 
