@@ -246,7 +246,7 @@ For example:
 
 Combine dense retrieval with BM25 to build a stronger hybrid search system.
 
-### 2. Integrate a Vector Database
+#### 2. Integrate a Vector Database ####
 
 Use one of the following vector databases:
 
