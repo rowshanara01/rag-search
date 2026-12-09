@@ -289,7 +289,7 @@ Identify unsupported claims and prevent answers that contain information not fou
 
 ---
 
-## Project Goal
+#### Project Goal ####
 
 Build an end-to-end, production-oriented Retrieval-Augmented Generation (RAG) system that allows users to search company documents and receive accurate, context-aware answers with source citations.
 
