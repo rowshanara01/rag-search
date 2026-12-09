@@ -266,7 +266,7 @@ This can improve the quality of the final context passed to the LLM.
 
 Extend document ingestion to support:
 
-- PDF files.
+-**** PDF files. ****
 - Microsoft Word (.docx) files.
 
 Extract their text, process the content, generate chunks, and add them to the knowledge base.
