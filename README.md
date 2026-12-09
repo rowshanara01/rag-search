@@ -256,7 +256,7 @@ Use one of the following vector databases:
 
 Store document embeddings and retrieve semantically similar chunks efficiently.
 
-### 3. Add a Cross-Encoder Reranker
+#### 3. Add a Cross-Encoder Reranker ####
 
 After retrieving the initial candidate documents, use a cross-encoder model to rerank them based on their relevance to the user's question.
 
