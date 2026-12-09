@@ -262,7 +262,7 @@ After retrieving the initial candidate documents, use a cross-encoder model to r
 
 This can improve the quality of the final context passed to the LLM.
 
-### 4. Support PDF and Word Documents
+#### 4. Support PDF and Word Documents ####
 
 Extend document ingestion to support:
 
